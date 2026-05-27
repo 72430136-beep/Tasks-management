@@ -7,7 +7,7 @@ function Tasks({ tasks, onAddTask, onDeleteTask, onToggleComplete }) {
     e.preventDefault();
     if (taskInput.trim() === '') return;
     
-    onAddTask(taskInput.trim()); // استدعاء دالة الإضافة من الملف الرئيسي
+    onAddTask(taskInput.trim());
     setTaskInput('');
   };
 
