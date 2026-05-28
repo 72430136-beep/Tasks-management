@@ -41,6 +41,22 @@ To host, run, and compile this application locally on your computer, follow thes
 ### 4. About
 ![About Page](./public/screenshots/about.png)
 
+## Group Contribution Statement
+
+### Sana
+- Developed core React components and main layout structure.
+- Connected pages using React Router v6 for navigation without browser refresh.
+- Handled global state logic in App.js to share data between components.
+- Wrote functions to add tasks, delete tasks, and toggle task status.
+- Managed local Git lifecycle, commits history, and online GitHub setup.
+
+### Malak
+- Designed the user interface for all components and pages using Tailwind CSS.
+- Ensured full responsive layouts for mobile smartphones, tablets, and desktops.
+- Built logic on the Analytics page to calculate tasks numbers in real-time.
+- Conducted overall application manual testing and fixed visual display bugs.
+- Captured system screenshots, organized assets, and compiled the project documentation.
+
 ### 1. Clone the Workspace
 ```bash
 git clone [https://github.com/](https://github.com/)[72430136-beep]/tasksapp.git
