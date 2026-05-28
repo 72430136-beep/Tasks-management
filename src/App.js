@@ -28,7 +28,7 @@ function App() {
     <Router>
       <div dir="ltr" className="font-sans min-h-screen bg-gray-50 text-gray-800">
         <nav className="bg-slate-900 p-4 text-white shadow-md flex justify-between items-center px-6 md:px-12">
-          <div className="text-xl font-bold tracking-wide text-indigo-400">Task management</div>
+          <div className="text-xl font-bold tracking-wide text-indigo-400">TaskFlow</div>
           <div className="space-x-4 md:space-x-6 font-medium">
             <Link to="/" className="hover:text-indigo-300 transition-colors">Home</Link>
             <Link to="/tasks" className="hover:text-indigo-300 transition-colors">Tasks</Link>
